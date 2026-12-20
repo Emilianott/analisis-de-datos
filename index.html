@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Introducción al análisis de datos, sus herramientas y su importancia.">
+    <title>Análisis de Datos | De los datos a las decisiones</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #243447;
+            background-color: #f5f8fb;
+        }
+
+        header {
+            background-color: #10243a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h1, h2, h3 {
+            color: #1769aa;
+        }
+
+        .intro {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .imagenes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        article {
+            background-color: white;
+            padding: 15px;
+            border-radius: 12px;
+        }
+
+        article img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .proceso {
+            background-color: #dff4f5;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        footer {
+            background-color: #10243a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 700px) {
+            .imagenes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Análisis de Datos</h1>
+        <p>De la información a las decisiones</p>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#importancia">Importancia</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#recursos">Recursos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="intro" id="inicio">
+            <h2>¿Qué es el análisis de datos?</h2>
+
+            <p>
+                El análisis de datos es un proceso que permite recopilar,
+                organizar, limpiar y estudiar información para encontrar
+                patrones y obtener conclusiones útiles.
+            </p>
+
+            <p>
+                Actualmente, las empresas utilizan los datos para comprender
+                su rendimiento, identificar oportunidades y tomar mejores
+                decisiones.
+            </p>
+        </section>
+
+        <section id="importancia">
+            <h2>Importancia del análisis de datos</h2>
+
+            <div class="imagenes">
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800"
+                        alt="Panel de control con gráficos y visualizaciones de datos">
+
+                    <h3>Visualización de datos</h3>
+
+                    <p>
+                        Los gráficos permiten interpretar información
+                        y comprender los resultados de una manera sencilla.
+                    </p>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=800"
+                        alt="Equipo de profesionales trabajando en conjunto">
+
+                    <h3>Toma de decisiones</h3>
+
+                    <p>
+                        El análisis de información ayuda a las organizaciones
+                        a tomar decisiones basadas en evidencia.
+                    </p>
+                </article>
+
+                <article>
+                    <img
+                        src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                        alt="Persona trabajando con información en una computadora">
+
+                    <h3>Tecnología</h3>
+
+                    <p>
+                        Las herramientas tecnológicas permiten procesar
+                        grandes cantidades de información.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="proceso" id="proceso">
+            <h2>Etapas del análisis de datos</h2>
+
+            <p>Un proyecto de análisis de datos generalmente incluye:</p>
+
+            <ul>
+                <li>Recopilación de información.</li>
+                <li>Limpieza y preparación de los datos.</li>
+                <li>Transformación de la información.</li>
+                <li>Análisis e interpretación de resultados.</li>
+                <li>Creación de gráficos y reportes.</li>
+            </ul>
+        </section>
+
+        <section id="recursos">
+            <h2>Recursos para aprender más</h2>
+
+            <p>
+                Puedes continuar aprendiendo sobre análisis de datos
+                mediante los siguientes recursos:
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://learn.microsoft.com/es-es/power-bi/"
+                       target="_blank" rel="noopener noreferrer">
+                        Microsoft Power BI
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.kaggle.com/datasets"
+                       target="_blank" rel="noopener noreferrer">
+                        Kaggle - Conjuntos de datos
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.ibm.com/topics/data-analytics"
+                       target="_blank" rel="noopener noreferrer">
+                        IBM - Data Analytics
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto de práctica HTML5</p>
+        <p>Análisis de Datos | Tecnología e Información</p>
+    </footer>
+
+</body>
+</html>
